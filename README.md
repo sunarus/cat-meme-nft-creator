@@ -55,6 +55,10 @@ python -m catnft doctor
 - Tidak menghubungi blockchain — semua kerja dilakukan lokal,
   kecuali mengunduh gambar kucing dari CATAAS.
 
+## Pemilik / Owner
+
+Dibuat oleh pemilik wallet publik `0xbb7ae3f19aafe374eecedec0d65611d445921826` (wallet mint NFT, profil OpenSea `defisniper`). Wallet ini tercatat sebagai `creator` di metadata NFT yang dihasilkan tool ini (`catnft/nft.py`).
+
 ## Lisensi
 
 MIT — lihat `LICENSE`.
